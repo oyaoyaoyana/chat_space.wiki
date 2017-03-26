@@ -37,6 +37,7 @@ http://qiita.com/jnchito/items/dedb3b889ab226933ccf
 - BEM記法と組み合わせる
 
 ## 命名規則
+[参考記事](http://qiita.com/genzouw/items/35022fa96c120e67c637)
 1.全般
 大文字を利用しない
 
@@ -53,6 +54,7 @@ http://qiita.com/jnchito/items/dedb3b889ab226933ccf
 
 中間テーブルの場合
 〜s（複数形） + "_" + 〜s（複数形）
+
 
 
 3.カラム編
