@@ -64,3 +64,10 @@ http://qiita.com/jnchito/items/dedb3b889ab226933ccf
 
 - 三項演算子
  条件 ? "true" : "false"
+
+- クラス名を考える時
+"group".classify
+=>"Group"
+
+"people".classify
+=> "Person"
